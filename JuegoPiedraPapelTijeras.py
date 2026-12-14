@@ -1,21 +1,19 @@
-jugador1=input("Elija su opcion: piedra, papel o tijera: ")
-jugador2=input("Elija su opcion: piedra, papel o tijera: ")
+print("Hola, bienvenido al juego de Piedra, Papel o Tijera")
 
-jugador1=jugador1.lower()
-jugador2=jugador2.lower()   
+nombre1 = input("Jugador 1, ingresa tu nombre: ")
+nombre2 = input("Jugador 2, ingresa tu nombre: ")
 
-while jugador1==jugador2:
-    print("Empate, elija otra vez")
-    jugador1=input("Elija su opcion: piedra, papel o tijera: ")
-    jugador2=input("Elija su opcion: piedra, papel o tijera: ")
-    if jugador1!=jugador2:
-        break
-if jugador1=="piedra" and jugador2=="tijera":
-    print("Jugador 1 gana")
-elif jugador1=="papel" and jugador2=="piedra":
-    print("Jugador 1 gana")
-elif jugador1=="tijera" and jugador2=="papel":
-    print("Jugador 1 gana")
+jugador1 = input(f"{nombre1}, elija su opción (piedra, papel o tijera): ").lower()
+jugador2 = input(f"{nombre2}, elija su opción (piedra, papel o tijera): ").lower()
+
+while jugador1 == jugador2:
+    print("Empate, elijan otra vez.")
+    jugador1 = input(f"{nombre1}, elija su opción (piedra, papel o tijera): ").lower()
+    jugador2 = input(f"{nombre2}, elija su opción (piedra, papel o tijera): ").lower()
+
+if (jugador1 == "piedra" and jugador2 == "tijera") or \
+   (jugador1 == "papel" and jugador2 == "piedra") or \
+   (jugador1 == "tijera" and jugador2 == "papel"):
+    print(f"¡{nombre1} gana!")
 else:
-    print("Jugador 2 gana")    
-
+    print(f"¡{nombre2} gana!")
